@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="description" content="Minseo's Personal Website - Exchange Student at UC Berkeley">
+        <meta name="author" content="Minseo Ko">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>"Minseo's website!"</title>
+    </head>
+
+    <body>
+        <h1>Welcome to Minseo's Website!</h1>
+        <p>Hi~ My name is Minseo Ko! I am an exchange student here in UC Berkeley, and it has been 65 days after I came here.
+            I am from Korea, and my hometown is Ulsan. I want introduce about my self! I hope you love it.<br>
+            <br>First, I will introduce little bit about my self. <br>Second, I want to tell you what my hobby is.<br> 
+            Third, I will show you my projects (blogs).<br> <br>   </p>
+
+    <section id="introduction">
+    <h2>Introduction</h2>
+    <div class="profile-container">
+            <div class="profile-photo">
+                <img src="IMG_4879 3.jpeg" alt="photo" width="200">
+            </div>
+            <div class="profile-info">
+                <ul>
+                  <li><strong>Name:</strong> Minseo Ko</li>
+                 <li><strong>Major:</strong> English Langauge Education</li>
+                <li><strong>From:</strong> Ulsan, Korea</li>
+                 <li><strong>Current:</strong> UC Berkeley</li>
+                </ul>
+
+             </div></div>
+    </section>
+
+    <div class="more-about-me">
+                    <p>💗 Wanna know more about me?
+                        <a href="second.html" target="_blank">Click Here!</a>
+                    </p>
+                </div>
+
+    <section id="hobbies">
+        <h2>Hobbies</h2>
+        <p>My hobby is watching Anime. I can recommend you some!</p>
+        <ul>
+            <li>Hunter X Hunter</li>
+            <li>Haikyu!!</li>
+            <li>Jujutsu Kaisen</li>
+            <li>The Disastrous Life of Saiki k.</li>
+        </ul>
+        <img src="haikyu.jpeg" alt="Haikyu" class="taste-img"width="200">
+        <img src="hxh.jpeg" alt="HXH" class="taste-img"width="200">
+        <img src="jjk.jpeg" alt="Jujutsu Kaisen" class="taste-img"width="200">
+        <img src="skj.jpeg" alt="Disastrous Life of Saiki k." class="taste-img"width="200">
+
+
+    </section>
+
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <h3>Blog - Stories of my life</h3>
+        <div class="blog-item">
+            <span class="post-date">Feb 21: </span>
+            <a href="https://blog.naver.com/minnie06123/224217683613" class="post-link">Normal weekend in Berkeley</a><br>
+            <span class="post-date">June 26: </span>
+            <a href="https://blog.naver.com/minnie06123/223911867216" class="post-link">My lovely day in Korea University</a><br>
+            <span class="post-date">May 26: </span>
+            <a href="https://blog.naver.com/minnie06123/223878496337" class="post-link">Band performance day!</a>
+
+        </div>
+
+        
+    </section>
+
+    <section id="contact-form">
+    <h3>Want to get updates?</h3>
+    <form>
+        <input type="email" placeholder="Your email address">
+        <button type="submit">Subscribe</button>
+    </form>
+    </section>
+
+<script>
+    window.onload = function() {
+        const name = prompt("What is your name?");
+        if (name) {
+            alert("Hi " + name + "! Welcome to Minseo's Website!");
+        } else {
+            alert("Welcome! Enjoy your stay on my website!");
+        }
+    };
+</script>
+    </body>
+</html>
